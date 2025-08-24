@@ -1,13 +1,9 @@
-/**
- * @format
- */
-
+import 'react-native';
 import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
 import App from '../App';
+import renderer from 'react-test-renderer';
 
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
-  });
+test('renders app', () => {
+  const tree = renderer.create(<App />).toJSON();
+  expect(tree).toBeTruthy();
 });

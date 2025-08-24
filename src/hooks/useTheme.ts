@@ -1,0 +1,1 @@
+export { useAppTheme } from '@theme/provider';
